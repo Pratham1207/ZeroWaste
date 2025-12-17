@@ -2,7 +2,7 @@
 include_once './includes/header.php';
 include_once './config/database.php';
 
-// Fetch counter data from database
+// Fetch counter data from database 
 $totalDonations = 0;
 $totalVolunteers = 0;
 
@@ -24,22 +24,22 @@ if ($volunteerResult) {
 ?>
 
 <?php if (isset($_SESSION['logout_message']) && $_SESSION['logout_message'] == 'logout_success'): ?>
-    <div class="alert alert-success alert-dismissible fade show position-fixed top-0 start-50 translate-middle-x mt-3"
-        role="alert" style="z-index: 9999; max-width: 500px;">
-        ✅ You have been logged out successfully!
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-    </div>
-    <script>
-        setTimeout(function () {
-            const alert = document.querySelector('.alert');
-            if (alert) {
-                alert.style.transition = 'opacity 0.5s ease-out';
-                alert.style.opacity = '0';
-                setTimeout(() => alert.remove(), 500);
-            }
-        }, 3000);
-    </script>
-    <?php unset($_SESSION['logout_message']); ?>
+<div class="alert alert-success alert-dismissible fade show position-fixed top-0 start-50 translate-middle-x mt-3"
+    role="alert" style="z-index: 9999; max-width: 500px;">
+    ✅ You have been logged out successfully!
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+<script>
+setTimeout(function() {
+    const alert = document.querySelector('.alert');
+    if (alert) {
+        alert.style.transition = 'opacity 0.5s ease-out';
+        alert.style.opacity = '0';
+        setTimeout(() => alert.remove(), 500);
+    }
+}, 3000);
+</script>
+<?php unset($_SESSION['logout_message']); ?>
 <?php endif; ?>
 
 <main>
@@ -311,8 +311,8 @@ if ($volunteerResult) {
 
                                 <div class="counter-thumb mt-4">
                                     <div class="d-flex">
-                                        <span class="counter-number" data-from="1" data-to="<?php echo $totalDonations; ?>"
-                                            data-speed="2000"></span>
+                                        <span class="counter-number" data-from="1"
+                                            data-to="<?php echo $totalDonations; ?>" data-speed="2000"></span>
                                         <span class="counter-number-text">+</span>
                                     </div>
                                     <span class="counter-text">Meals Donated</span>
@@ -320,8 +320,8 @@ if ($volunteerResult) {
 
                                 <div class="counter-thumb mt-4">
                                     <div class="d-flex">
-                                        <span class="counter-number" data-from="1" data-to="<?php echo $totalVolunteers; ?>"
-                                            data-speed="2000"></span>
+                                        <span class="counter-number" data-from="1"
+                                            data-to="<?php echo $totalVolunteers; ?>" data-speed="2000"></span>
                                         <span class="counter-number-text">+</span>
                                     </div>
                                     <span class="counter-text">Volunteers</span>
